@@ -38,14 +38,6 @@ Verify paths:
 python train.py --verify_only
 ```
 
-## Demo video (no dataset)
-
-```powershell
-python scripts/create_demo_video.py
-```
-
-Creates `data/demo/demo.mp4`. See `data/demo/expected_output_example.txt` for an **illustrative** output shape (real segments depend on content and thresholds).
-
 ## Train baseline
 
 ```powershell

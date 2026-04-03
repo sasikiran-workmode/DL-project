@@ -1,0 +1,31 @@
+{
+  "train_fps": 6.0,
+  "inference_fps": 2.0,
+  "batch_size": 8,
+  "num_epochs": 15,
+  "learning_rate": 0.001,
+  "train_val_split": 0.2,
+  "num_workers": 0,
+  "similarity_threshold": 0.22,
+  "smoothing_sigma_frames": 2.0,
+  "min_segment_seconds": 0.6,
+  "merge_gap_seconds": 0.35,
+  "baseline_checkpoint": "models/baseline.pt",
+  "baseline_config_name": "models/baseline_train_config.json",
+  "openclip_model_name": "ViT-B-16",
+  "openclip_pretrained": "openai",
+  "demo_video_path": "data/demo/demo.mp4",
+  "expected_output_example_path": "data/demo/expected_output_example.txt",
+  "max_frames_per_video": 12000,
+  "frame_resize_max_side": 320,
+  "speaking_class_keywords": [
+    "talk",
+    "speak",
+    "conversation",
+    "laugh",
+    "phone",
+    "whisper",
+    "sing"
+  ],
+  "extra": {}
+}

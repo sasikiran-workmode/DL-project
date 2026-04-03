@@ -1,0 +1,11 @@
+﻿.venv/
+__pycache__/
+*.pyc
+models/*.pt
+!models/.gitkeep
+.pytest_cache/
+.DS_Store
+data/charades/videos/
+data/charades/annotations/
+*.mp4
+!data/demo/demo.mp4

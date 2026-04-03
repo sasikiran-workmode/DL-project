@@ -1,0 +1,16 @@
+Example output format (illustrative; real segments depend on video and model/threshold)
+
+Mode: OpenCLIP (ViT-B/16)
+Query: "person speaking"
+Inference FPS: 2.0
+Threshold: 0.22
+Smoothing sigma (frames): 2.0
+
+Segments (start - end, confidence):
+00:00 - 00:02  (conf=0.31)
+00:05 - 00:08  (conf=0.28)
+
+If no segments are found, the UI will say so — try lowering the threshold or changing the query.
+
+Mode: Baseline (Charades speaking)
+The baseline is trained to detect speech-related Charades actions (weak labels). Arbitrary text is logged but does not change the binary "speaking" detector.

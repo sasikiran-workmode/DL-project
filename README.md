@@ -1,6 +1,6 @@
 ﻿# Video moment retrieval (CPU, Charades baseline + OpenCLIP)
 
-Two-phase **local** system: (1) lightweight **MobileNetV3-small** baseline trained on a **Charades** subset with weak **speaking** labels; (2) **OpenCLIP ViT-B/16** inference-only retrieval with prompt ensembling and temporal smoothing.
+Two-phase **local** system: (1) lightweight **MobileNetV3-small** baseline trained on a **Charades** subset with weak **speaking** labels; (2) **OpenCLIP ViT-L/14** inference-only retrieval with prompt ensembling and temporal smoothing.
 
 ## Requirements
 
